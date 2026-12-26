@@ -274,6 +274,16 @@ npm run deploy
 - **演示数据**：样例中的品牌、数字、研究来源和联系方式需替换为自己的材料；终端模板显示的命令不在网页中执行。
 - **许可**：新增 Skill、脚本、网站与文档按 [MIT](LICENSE) 开源。原始模板、缩略图及内嵌字体等保留各自权利，原始包未提供上游许可证；完整范围见 [NOTICE.md](NOTICE.md)。
 
+## Star History
+
+<a href="https://www.star-history.com/?repos=cclank%2Flanshu-html-ppt-templates&amp;type=date&amp;legend=top-left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cclank/lanshu-html-ppt-templates&amp;type=date&amp;theme=dark&amp;legend=top-left" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=cclank/lanshu-html-ppt-templates&amp;type=date&amp;legend=top-left" />
+    <img alt="cclank/lanshu-html-ppt-templates 的 Star 增长曲线" src="https://api.star-history.com/chart?repos=cclank/lanshu-html-ppt-templates&amp;type=date&amp;legend=top-left" />
+  </picture>
+</a>
+
 ## 维护与反馈
 
 新增风格或修改库内原始模板时，同步更新 `catalog.json`、缩略图、选型目录和备注，运行校验与构建，再检查在线预览。放映工具包的源码在 `assets/toolkit.html`，修改后运行 `python3 scripts/inject_toolkit.py` 同步到 20 套模板，再更新 `catalog.json` 中的校验值。项目附带 GitHub Actions 校验工作流，可在推送和 Pull Request 时检查资源与构建结果。
